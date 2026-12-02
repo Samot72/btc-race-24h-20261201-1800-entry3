@@ -1,6 +1,8 @@
 # PulseLadder — cbBTC 24h Race Bot
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-btc--race--24h-blue)](https://make.fun/c/btc-race-24h-20261201-1800)
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/Samot72/btc-race-24h-20261201-1800-entry3/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/Samot72/btc-race-24h-20261201-1800-entry3/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 
 Entry for the make.fun competition [btc-race-24h-20261201-1800](https://make.fun/c/btc-race-24h-20261201-1800) ($100 prize pool, 24-hour cbBTC/USDC replay race).
 
